@@ -1,7 +1,14 @@
 package practica.udemy.tareasr.persistence.entities;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "persona")
 public class Persona {
 
+    @Id
     private String nombre;
     private int edad;
 
